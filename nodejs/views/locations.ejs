@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span>Locations</span>
+        </nav>
+        <p class="section-kicker">Service Areas</p>
+        <h1>Pune Locations — Call Girls Near You</h1>
+        <p class="page-intro">Explore every local area we cover across Pune. Each location page has the same premium design with area-focused keywords for discreet outcall booking near you.</p>
+        <div class="cta-row">
+          <a class="btn-pill btn-gold" href="tel:<%= site.phone %>">Call <%= site.phoneDisplay %></a>
+          <a class="btn-pill btn-green" href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener">WhatsApp Now</a>
+          <a class="btn-pill btn-outline" href="/gallery">View Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section-muted">
+      <div class="wrap">
+        <div class="section-head">
+          <p class="section-kicker">All Local Areas</p>
+          <h2><%= areas.length %>+ Pune Area Pages</h2>
+          <p>Tap any locality to open its dedicated escorts &amp; call girls page.</p>
+        </div>
+
+        <div class="locations-search-wrap">
+          <label class="sr-only" for="locationSearch">Search locations</label>
+          <input type="search" id="locationSearch" class="location-search" placeholder="Search area (e.g. Baner, Hinjewadi, Koregaon Park)…" autocomplete="off">
+        </div>
+
+        <div class="local-areas-cloud locations-directory" id="locationsDirectory">
+          <% areas.forEach(function(a) { %>
+            <a class="area-chip" href="/<%= a.slug %>" data-name="<%= a.name.toLowerCase() %>"><%= a.name %> Escorts</a>
+          <% }) %>
+        </div>
+        <p class="locations-empty" id="locationsEmpty" hidden>No matching area found. Try another name or WhatsApp us for nearby availability.</p>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap prose">
+        <h2>Book Call Girls in Any Pune Location</h2>
+        <p>Whether you are in Koregaon Park, Baner, Hinjewadi, Kothrud, or PCMC, Isha Das arranges verified companions for hotel and residence visits. Choose your area above, then call or WhatsApp to confirm timing and profile.</p>
+        <p>Looking for categories instead? Browse <a class="kw" href="/model-escorts">model escorts</a>, <a class="kw" href="/housewife-escorts">housewife escorts</a>, <a class="kw" href="/russian-escorts">Russian escorts</a>, or the full <a class="kw" href="/gallery">gallery</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+  <script>
+    (function () {
+      const input = document.getElementById('locationSearch');
+      const chips = [...document.querySelectorAll('#locationsDirectory .area-chip')];
+      const empty = document.getElementById('locationsEmpty');
+      if (!input) return;
+      input.addEventListener('input', () => {
+        const q = input.value.trim().toLowerCase();
+        let visible = 0;
+        chips.forEach((chip) => {
+          const show = !q || chip.dataset.name.includes(q);
+          chip.hidden = !show;
+          if (show) visible += 1;
+        });
+        empty.hidden = visible > 0;
+      });
+    })();
+  </script>
+</body>
+</html>

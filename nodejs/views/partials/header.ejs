@@ -1,0 +1,23 @@
+<div class="topbar">
+  ★ <strong><%= site.brand %></strong> · Trusted Pune Call Girls Agency · From ₹4,999 · 18+ Only
+</div>
+
+<header class="site-header">
+  <div class="wrap nav">
+    <a href="/" class="brand">
+      <span class="brand-name gold-text"><%= site.brand %></span>
+      <span class="brand-tag"><%= site.tagline %></span>
+    </a>
+    <ul class="nav-links">
+      <% site.nav.forEach(function(item) { %>
+        <li><a href="<%= item.href %>"<%= currentPath === item.href ? ' aria-current="page"' : '' %>><%= item.label %></a></li>
+      <% }) %>
+    </ul>
+    <button class="menu-btn" id="menuToggle" aria-label="Open menu">☰</button>
+  </div>
+  <div class="mobile-nav" id="mobileNav">
+    <% site.nav.forEach(function(item) { %>
+      <a href="<%= item.href %>"><%= item.label %></a>
+    <% }) %>
+  </div>
+</header>

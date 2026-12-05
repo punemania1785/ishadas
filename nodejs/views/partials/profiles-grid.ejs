@@ -1,0 +1,29 @@
+<div class="profile-grid">
+  <% list.forEach(function(p, i) { %>
+    <article class="card-lux profile-card">
+      <div class="media">
+        <img src="/images/<%= p.img %>" alt="<%= p.name %> Pune escort - Isha Das" loading="lazy" width="480" height="640">
+        <div class="profile-badges">
+          <span class="badge badge-online">Online</span>
+          <% if (i < 4) { %><span class="badge badge-new">New</span><% } %>
+          <span class="badge badge-vip">VIP</span>
+        </div>
+        <div class="profile-overlay">
+          <h3><%= p.name %></h3>
+          <p class="meta"><%= p.type || 'VIP Elite · Pune' %></p>
+        </div>
+      </div>
+      <div class="profile-body">
+        <div class="profile-row">
+          <span class="price">₹5,500/hr</span>
+          <span class="rating">★ <%= p.stars === 5 ? '4.9' : '4.8' %></span>
+        </div>
+        <% if (p.desc) { %><p class="profile-desc"><%= p.desc %></p><% } %>
+        <div class="profile-actions">
+          <a class="btn-gold" href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener">WhatsApp</a>
+          <a class="call-outline" href="tel:<%= site.phone %>">Call</a>
+        </div>
+      </div>
+    </article>
+  <% }) %>
+</div>

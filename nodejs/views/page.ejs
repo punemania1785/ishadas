@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <main>
+    <section class="page-hero">
+      <div class="wrap">
+        <nav class="breadcrumbs" aria-label="Breadcrumb">
+          <a href="/">Home</a>
+          <span>/</span>
+          <span><%= page.heading %></span>
+        </nav>
+        <p class="section-kicker"><%= page.kicker %></p>
+        <h1><%= page.heading %></h1>
+        <p class="page-intro"><%= page.intro %></p>
+        <div class="cta-row">
+          <a class="btn-pill btn-gold" href="tel:<%= site.phone %>">Call <%= site.phoneDisplay %></a>
+          <a class="btn-pill btn-green" href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener">WhatsApp Now</a>
+          <a class="btn-pill btn-outline" href="/gallery">View Gallery</a>
+        </div>
+      </div>
+    </section>
+
+    <% if (page.sections && page.sections.length) { %>
+      <section class="section">
+        <div class="wrap prose">
+          <% page.sections.forEach(function(sec) { %>
+            <h2><%= sec.heading %></h2>
+            <% sec.paragraphs.forEach(function(para) { %>
+              <p><%= para %></p>
+            <% }) %>
+          <% }) %>
+        </div>
+      </section>
+    <% } %>
+
+    <% if (page.showContact) { %>
+      <section class="section section-muted">
+        <div class="wrap">
+          <div class="contact-cards">
+            <a class="card-lux contact-card" href="tel:<%= site.phone %>">
+              <strong>📞 Call</strong>
+              <span><%= site.phoneDisplay %></span>
+            </a>
+            <a class="card-lux contact-card" href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener">
+              <strong>💬 WhatsApp</strong>
+              <span>Chat for fast booking</span>
+            </a>
+            <div class="card-lux contact-card">
+              <strong>📍 Service Area</strong>
+              <span>All major Pune areas &amp; hotels</span>
+            </div>
+          </div>
+        </div>
+      </section>
+    <% } %>
+
+    <% if (page.showRates) { %>
+      <section class="section section-muted">
+        <div class="wrap">
+          <div class="rates-wrap">
+            <table class="rates-table">
+              <thead>
+                <tr>
+                  <th>Duration</th>
+                  <th>Our Rates</th>
+                  <th>Competitor Rates</th>
+                </tr>
+              </thead>
+              <tbody>
+                <% rates.forEach(function(r) { %>
+                  <tr>
+                    <td><%= r.duration %></td>
+                    <td><%= r.ours %></td>
+                    <td><%= r.competitor %></td>
+                  </tr>
+                <% }) %>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    <% } %>
+
+    <% if (page.showServices) { %>
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-kicker">Beyond The Physical</p>
+            <h2>Our Premium Services</h2>
+          </div>
+          <div class="services-grid">
+            <% services.forEach(function(s) { %>
+              <article class="card-lux service-card">
+                <div class="icon"><%= s.icon %></div>
+                <h3><%= s.title %></h3>
+                <p><%= s.desc %></p>
+              </article>
+            <% }) %>
+          </div>
+        </div>
+      </section>
+    <% } %>
+
+    <% if (page.showProfiles) { %>
+      <section class="section section-muted">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-kicker">Featured Profiles</p>
+            <h2>Verified Companions</h2>
+            <p>Handpicked profiles available for discreet meetings across Pune.</p>
+          </div>
+          <%- include('partials/profiles-grid', { list: profiles }) %>
+        </div>
+      </section>
+    <% } %>
+
+    <% if (page.showLatest) { %>
+      <section class="section">
+        <div class="wrap">
+          <div class="section-head">
+            <p class="section-kicker">Just Arrived</p>
+            <h2>Latest High Profile Call Girls</h2>
+          </div>
+          <%- include('partials/profiles-grid', { list: latestProfiles }) %>
+        </div>
+      </section>
+    <% } %>
+
+    <section class="section">
+      <div class="wrap prose">
+        <h2>Book <%= page.heading %> with <%= site.brand %></h2>
+        <p>Ready to meet? Call or WhatsApp us now for verified <a class="kw" href="/pune-escorts-services">Pune escorts</a>, transparent <a class="kw" href="/rates">rates</a>, and complete privacy. Browse the <a class="kw" href="/gallery">gallery</a> or go straight to <a class="kw" href="/contact-me">contact</a>.</p>
+      </div>
+    </section>
+  </main>
+
+  <%- include('partials/footer') %>
+</body>
+</html>

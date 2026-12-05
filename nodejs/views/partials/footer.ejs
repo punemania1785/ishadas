@@ -1,0 +1,42 @@
+<footer class="site-footer">
+  <div class="wrap footer-grid">
+    <div class="footer-col">
+      <h3>Menu</h3>
+      <ul>
+        <% site.footerMenu.forEach(function(item) { %>
+          <li><a href="<%= item.href %>"><%= item.label %></a></li>
+        <% }) %>
+      </ul>
+    </div>
+    <div class="footer-col">
+      <h3>Service</h3>
+      <ul>
+        <% site.footerServices.forEach(function(item) { %>
+          <li><a href="<%= item.href %>"><%= item.label %></a></li>
+        <% }) %>
+      </ul>
+    </div>
+    <div class="footer-col footer-contact">
+      <h3>Quick Contact</h3>
+      <p class="footer-blurb">Premium Pune escorts &amp; call girls — verified profiles, discreet booking, 24×7 support.</p>
+      <ul>
+        <li><a href="tel:<%= site.phone %>">📞 <%= site.phoneDisplay %></a></li>
+        <li><a href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener">💬 WhatsApp Now</a></li>
+        <li><a href="/contact-me">✉️ Contact Form</a></li>
+        <li><a href="/rates">₹ View Rates</a></li>
+        <li><a href="/gallery">✨ Browse Gallery</a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="wrap footer-bottom">
+    <p>© <%= new Date().getFullYear() %> ishadas.com - All rights reserved.</p>
+    <p>Disclaimer: This website is strictly for adults aged 18 years and above. By entering this website, you confirm that you are at least 18 years of age and you agree to our terms and conditions.</p>
+  </div>
+</footer>
+
+<div class="sticky-cta">
+  <a class="sticky-call" href="tel:<%= site.phone %>">📞 Call Now</a>
+  <a class="sticky-wa" href="https://wa.me/<%= site.whatsapp %>" target="_blank" rel="noopener">💬 WhatsApp</a>
+</div>
+
+<script src="/js/main.js"></script>

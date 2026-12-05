@@ -1,0 +1,383 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <%- include('partials/head') %>
+</head>
+<body>
+  <%- include('partials/header') %>
+
+  <section class="hero" id="home">
+    <div class="hero-bg" aria-hidden="true"></div>
+    <div class="hero-overlay" aria-hidden="true"></div>
+    <div class="hero-dots" aria-hidden="true"></div>
+    <div class="wrap hero-inner">
+      <p class="hero-kicker">Isha Das · 24×7 · No Advance · 18+ Only</p>
+      <h1>Premier <span class="accent"><%= loc.name %> Escorts</span> &amp; Call Girls: Memorable Moments with Elite Companions</h1>
+      <p class="hero-lead">
+        In this magnificent city of seduction, where elegance, charm, and discretion are haphazardly combined in moments that resonate in your heart and mind, we cordially welcome Isha Das to the top escort services in <%= loc.name %>. Our goal at our <a class="kw" href="https://ishadas.com"><%= loc.name %> escorts</a> service agency is to fulfill your deepest desires by offering you the best companionship possible—a blend of sophistication and excitement.
+      </p>
+      <div class="cta-row">
+        <a class="btn-pill btn-gold" href="tel:<%= phone %>">Call <%= phoneDisplay %></a>
+        <a class="btn-pill btn-green" href="https://wa.me/<%= whatsapp %>" target="_blank" rel="noopener">WhatsApp Now</a>
+        <a class="btn-pill btn-outline" href="/gallery">View Profiles</a>
+      </div>
+      <div class="feature-pills">
+        <span class="pill"><span class="dot"></span> Live Now</span>
+        <span class="pill">₹ No Advance Pay</span>
+        <span class="pill">⚡ 30–45 Min Delivery</span>
+        <a class="pill" href="#contact">📍 Call Girl Near Me</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats-bar">
+    <div class="wrap stats-grid">
+      <div><strong>5+</strong><span>Years Trusted</span></div>
+      <div><strong>40+</strong><span>Verified Profiles</span></div>
+      <div><strong>8K+</strong><span>Happy Clients</span></div>
+      <div><strong>4.9★</strong><span>612 Reviews</span></div>
+    </div>
+  </section>
+
+  <section class="trust-section">
+    <div class="wrap trust-grid">
+      <article class="card-lux trust-card">
+        <p class="icon">✓</p>
+        <h3>100% Verified</h3>
+        <p>Every <%= loc.name %> call girl is personally verified with recent photos — no bait-and-switch listings.</p>
+      </article>
+      <article class="card-lux trust-card">
+        <p class="icon">🔒</p>
+        <h3>Complete Privacy</h3>
+        <p>Encrypted, confidential bookings for hotel and home visits. Your details stay yours.</p>
+      </article>
+      <article class="card-lux trust-card">
+        <p class="icon">⚡</p>
+        <h3>30 Min Delivery</h3>
+        <p>Fast dispatch for call girl service near me across <%= loc.name %>’s busiest corridors.</p>
+      </article>
+      <article class="card-lux trust-card">
+        <p class="icon">₹</p>
+        <h3>No Advance Pay</h3>
+        <p>Pay only after your companion arrives. Zero registration. Zero drama.</p>
+      </article>
+    </div>
+  </section>
+
+  <section class="section" id="about">
+    <div class="wrap prose">
+      <p>Our high-profile <a class="kw" href="https://ishadas.com"><%= loc.name %> call girls</a> are here to make your experience unforgettable, whether you're looking for a seductive evening, an attractive face to accompany you to an event that will be featured in the media, or a special little getaway where you need to forget about the everyday grind. Affordability, dependability, and complete satisfaction are given top priority when it comes to escort services in the city, and our services are always the first option.</p>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="profiles">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Handpicked For You</p>
+        <h2>Top Verified Call Girls in <%= loc.name %></h2>
+        <p>Discover Isha Das’s most requested companions — accurate photos, fixed rates, citywide outcall.</p>
+      </div>
+      <div class="profile-grid">
+        <% profiles.forEach(function(p, i) { %>
+          <article class="card-lux profile-card">
+            <div class="media">
+              <img src="/images/<%= p.img %>" alt="<%= p.name %> <%= loc.name %> escort call girl - Isha Das" width="480" height="640" loading="lazy">
+              <div class="profile-badges">
+                <span class="badge badge-online">Online</span>
+                <% if (i < 4) { %><span class="badge badge-new">New</span><% } %>
+                <span class="badge badge-vip">VIP</span>
+              </div>
+              <div class="profile-overlay">
+                <h3><%= p.name %></h3>
+                <p class="meta">VIP Elite · <%= loc.name %></p>
+              </div>
+            </div>
+            <div class="profile-body">
+              <div class="profile-row">
+                <span class="price">₹5,500/hr</span>
+                <span class="rating">★ <%= p.stars === 5 ? '4.9' : '4.8' %></span>
+              </div>
+              <p class="profile-desc"><%= p.desc %></p>
+              <div class="profile-actions">
+                <a class="btn-gold" href="https://wa.me/<%= whatsapp %>" target="_blank" rel="noopener">WhatsApp</a>
+                <a class="call-outline" href="tel:<%= phone %>">Call</a>
+              </div>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <p class="section-kicker">City Allure</p>
+      <h2>Learn About Isha Das, The <%= loc.name %> Call Girls Allure</h2>
+      <p>This vibrant city is the ideal setting for unforgettable adventures with our <a class="kw" href="https://ishadas.com">Call Girl <%= loc.name %></a> because of its intriguing blend of history, culture, and contemporary life. The city has a charm that might create an atmosphere of romance and adventure, whether it is in upscale neighbourhoods with a bustling nightlife or boisterous marketplaces with vibrant, spicy scents. Every hour you spend with our <%= loc.name %> call girls is enhanced by the city's vibrant environment, whether you're seeing the historic tourist attractions, dining at the well-known restaurants, or giving it you’re all in the sexy clubs. Here the past collides with the present giving undiscovered options of discovery and indulgence, be it resident or traveling tourist.</p>
+      <p>The city's landscape varies to fit every mood. You can discover its cultural legacy during the day, including the city's history, current art galleries, and historical landmarks. When night falls, the city transforms into an exciting area with rooftop bars, opulent lounges, and a vibrant nightlife. Because it's a busy area, this vibrant scene is the ideal setting for making famous memories with our elegant <%= loc.name %> escorts, who are familiar with the city and can pick the best spots to enhance your experience with their grace and beauty.</p>
+
+      <h2>Introducing Our Alluring <%= loc.name %> Call Girl Service</h2>
+      <p>Since our women are the heart and soul of our company, they are not only stunning but also incredibly seductive and intelligent. These women are not only lovely companions, but they are also vivacious, endearing, and all-around capable of making every moment memorable. You may be here on vacation, a last-minute event, or just to get away, or you may be in town on business and know you need some relaxation. Your stay in the city will be made more joyful, exciting, and magical by our escorts. This is what distinguishes them:</p>
+      <p><strong>Realistic and Diverse Profiles:</strong> To accommodate all tastes, our call girls come from various locations and have a variety of appearances and personality. Every profile is thoroughly examined to ensure authenticity and quality, ranging from young ladies who are energetic girls with spark to top-class models that are lush with sophistication.</p>
+      <p><strong>Proficiency in Connectivity:</strong> Our escorts are skilled at creating deep connections; they combine thoughtful conversation with light-hearted flirtation and personal interactions. The experience is memorable and fulfilling because they operate in accordance with your preferences.</p>
+      <p><strong>Cultural Allure:</strong> Our escorts are the ideal representation of the city's positive cultural vibe, adding a lovely touch of warmth and modernity. They may be wonderful companions whether exploring the area's top attractions or spending some private time with passion.</p>
+      <p>We choose our popular <%= loc.name %> call girls carefully, looking for those who are attractive, fun to be around, and professional. Do you prefer girls who are small, cute, and a bit playful, or do you like someone taller, like a supermodel, who can be very confident and impressive? Either way, our big list has someone who fits your taste. Eachindependent <%= loc.name %> escort is trained to make the experience go smoothly, whether it's a simple chat, something more exciting, or anything in between. Everything is done according to your preferences.</p>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="rates">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Transparent 2026 Rates</p>
+        <h2>Our <%= loc.name %> Call Girls Rates</h2>
+        <p>Pricing is clear, reasonable, and free of hidden fees. Model category, duration, and incall/outcall all affect rates. Every service is private and expert. For precise rates, get in touch with us.</p>
+      </div>
+      <div class="rates-wrap">
+        <table class="rates-table">
+          <thead>
+            <tr>
+              <th>Duration</th>
+              <th>Our Rates</th>
+              <th>Compititor Rates</th>
+            </tr>
+          </thead>
+          <tbody>
+            <% rates.forEach(function(r) { %>
+              <tr>
+                <td><%= r.duration %></td>
+                <td><%= r.ours %></td>
+                <td><%= r.competitor %></td>
+              </tr>
+            <% }) %>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <section class="section" id="categories">
+    <div class="wrap prose">
+      <p class="section-kicker">Explore Categories</p>
+      <h3>Diverse High-Profile Female Escorts Available in <%= loc.name %></h3>
+      <p>Our <%= loc.name %> escort service brings together a wide selection of erotic female companions drawn from across India and other countries. Every escort <%= loc.name %> profile is verified for authenticity, professionalism, and mutual comfort so clients can choose with confidence.</p>
+      <p><strong><a class="kw" href="/model-escorts">Model Escorts</a>:</strong> Elegant and camera-ready models who bring polished style and presence to any private or social occasion.</p>
+      <p><strong><a class="kw" href="/college-girl-escorts">20+ College Girls</a>:</strong> Fresh, energetic young women over 20 who offer lively conversation and a youthful, natural charm.</p>
+      <p><strong>Celebrity Look-Alike Escorts:</strong> Sophisticated companions who capture the glamour and poise associated with public figures.</p>
+      <p><strong><a class="kw" href="/russian-escorts">Russian Escorts</a>:</strong> Striking international companions known for their refined manners and distinctive European appeal.</p>
+      <p><strong>Thai Escort Girls:</strong> Graceful and attentive partners who combine warm hospitality with a gentle, exotic presence.</p>
+      <p><strong>Nepali Escorts:</strong> Soft-spoken and culturally graceful women who add a calm, caring touch to every meeting.</p>
+      <p><strong>Newly Married Girls:</strong> Discreet and affectionate partners who bring a blend of freshness and mature understanding.</p>
+      <p><strong>South Indian Escorts:</strong> Traditional yet modern women from the south who offer elegance, good conversation, and cultural warmth.</p>
+      <p><strong>Marathi Women:</strong> Local <%= loc.name %> and Maharashtra companions who understand the city well and create an easy, familiar connection.</p>
+      <p><strong><a class="kw" href="/housewife-escorts">Sexy Bhabhi Escorts</a>:</strong> Confident, experienced married women who provide mature companionship with a playful edge.</p>
+      <p><strong>Divorcee Women:</strong> Independent and self-assured partners who value open communication and genuine connection.</p>
+      <p><strong><a class="kw" href="/independent-pune-escorts">High-Quality Local Independent Escorts</a>:</strong> Authentic <%= loc.name %>-based companions who operate independently while maintaining high standards of service.</p>
+      <p><strong>Professional Massage Girls:</strong> Skilled companions trained in relaxing and sensual massage techniques for complete mind-and-body ease.</p>
+
+      <h3>Seductive Call Girls Services in <%= loc.name %> Custom Made for Your Pleasure</h3>
+      <p>Our <%= loc.name %> call girl services are meant to awaken your senses and bring your most daring fantasies to life. We provide a variety of options, each created to give you an exciting, sensual, and memorable experience that you'll want more of.</p>
+
+      <h3>In-Call and Out-Call Escort Girls Seduction</h3>
+      <p><strong>In-Call Indulgence:</strong> Experience a world of charm at our escorts’ private, upscale locations around the city. These cozy and inviting spots are set up for relaxation and romance, offering the ideal environment for your fantasies to come alive in a setting of pure enjoyment.</p>
+      <p><strong>Out-Call Passion:</strong> Want a private meeting at your preferred place? Our call girls can come to your hotel, home, or apartment, bringing their captivating charm right to you for a smooth and enticing experience that suits your schedule.</p>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="gallery">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Just Arrived</p>
+        <h2>Latest High Profile Call Girls Profile</h2>
+        <p>Fresh verified faces ready for discreet meetings across <%= loc.name %>.</p>
+      </div>
+      <div class="latest-grid">
+        <% latestProfiles.forEach(function(p, i) { %>
+          <article class="card-lux profile-card">
+            <div class="media">
+              <img src="/images/<%= p.img %>" alt="<%= p.name %> <%= p.type %> in <%= loc.name %> - Isha Das" width="480" height="640" loading="lazy">
+              <div class="profile-badges">
+                <span class="badge badge-online">Online</span>
+                <span class="badge badge-vip">VIP</span>
+              </div>
+              <div class="profile-overlay">
+                <h3><%= p.name %></h3>
+                <p class="meta"><%= p.type %></p>
+              </div>
+            </div>
+            <div class="profile-body">
+              <div class="profile-row">
+                <span class="price">₹5,500/hr</span>
+                <span class="rating">★ <%= p.stars === 5 ? '4.9' : '4.8' %></span>
+              </div>
+              <div class="profile-actions">
+                <a class="btn-gold" href="https://wa.me/<%= whatsapp %>" target="_blank" rel="noopener">WhatsApp</a>
+                <a class="call-outline" href="tel:<%= phone %>">Call</a>
+              </div>
+            </div>
+          </article>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h4>Sensual Customized Encounters</h4>
+      <p>Whether you're looking for a brief moment of passion or a long evening of enjoyment, our escorts are skilled at creating experiences that leave a lasting impression. Our offerings include:</p>
+      <p><strong>Sensual Pleasures:</strong> Let your fantasies come to life with our flexible escorts. They can turn any dream into reality, offering both romantic moments and exciting, adventurous experiences that push the boundaries of pleasure.</p>
+      <p><strong>Romantic Intimacy:</strong> Enjoy a candlelit dinner, take an emotional walk through the city’s beautiful streets, or experience the lively nightlife in its popular spots with a special partner who can create a magical atmosphere.</p>
+      <p><strong>Social Allure:</strong> Attract attention at business events, parties, or social gatherings with our highly skilled call girls. Their grace, elegance, and charm make them stand out in any crowd.</p>
+
+      <h4>Tempting Prices for Every Desire</h4>
+      <p>We believe that enjoyment should be easy to get without lowering the quality. Our prices are clear, flexible, and made to match your needs, so you always get great value:</p>
+      <p><strong>Standard Seduction:</strong> Simple prices for regular experiences, offering charming and satisfying moments at a cost that feels just right.</p>
+      <p><strong>Premium Passion:</strong> For those who want something special, our top-quality escorts provide unique, custom experiences that are worth every second, designed to make you feel completely enchanted.</p>
+
+      <h4>Confidently Exploring Your Fantasies</h4>
+      <p>Our escorts in <%= loc.name %> open the door to a world of fun and discovery. Whether you're looking for a sweet, romantic connection or a bold adventure in your most exciting dreams, our high-profile call girls are ready to impress and please. You can choose from various options, including:</p>
+      <p><strong>Thrilling Adventures:</strong> For those who love excitement, our escorts are up for bold, adventurous experiences that bring your fantasies to life in exciting and satisfying ways.</p>
+      <p><strong>Classic Seduction:</strong> Enjoy moments of classic closeness with escorts who create a cozy, welcoming environment, ideal for those wanting a traditional yet passionate experience.</p>
+      <p><strong>Erotic Exploration:</strong> From relaxing massages to daring fantasies, our escorts are skilled at creating experiences that challenge limits while keeping your comfort in mind, offering intense and satisfying pleasure.</p>
+      <p><strong>Playful Role-Playing:</strong> Let your imagination run wild with role-playing or special scenarios, designed to wake up your senses and bring a creative touch to your time together.</p>
+
+      <h4>Booking a Hotel for Your Encounter</h4>
+      <p>To make your experience with our <%= loc.name %> escorts even smoother, we can help you book the best hotel that goes well with your meeting. <%= loc.name %> has many places to stay, from fancy five-star hotels to small, cozy places. Each of these options provides a private and comfortable environment for your time with our call girls. Here’s how to pick and book the right hotel for you.</p>
+    </div>
+  </section>
+
+  <section class="section section-muted">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Beyond The Physical</p>
+        <h2>Our Premium Services</h2>
+        <p>Choose from wide range of experiences</p>
+      </div>
+      <div class="services-grid">
+        <% services.forEach(function(s) { %>
+          <article class="card-lux service-card">
+            <div class="icon"><%= s.icon %></div>
+            <h3><%= s.title %></h3>
+            <p><%= s.desc %></p>
+          </article>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap prose">
+      <h5>Selecting the Perfect Hotel for <%= loc.name %> Escort Services</h5>
+      <p><strong>Budget-Friendly Options:</strong> If cost is important, the city has many mid-range hotels that offer comfort and privacy without spending too much. This way, you can enjoy our affordable call girls in a place that matches your budget.</p>
+      <p><strong>Luxury Hotels:</strong> Choose a five-star hotel in the city’s fancy areas for a fancy setting that makes your experience even better. These hotels have big, comfortable suites, quiet check-in processes, and top-quality services, making them great for a night of fun with our high-class escorts.</p>
+      <p><strong>Boutique Hotels:</strong> If you’re looking for a more personal feel, think about boutique hotels that mix charm and privacy. These special places have cozy, stylish rooms that are perfect for a romantic or exciting date.</p>
+
+      <h5>How to Genuine Escort Service in <%= loc.name %>?</h5>
+      <p><strong>Check Facilities:</strong> Make sure the hotel you choose has the things you want, like a spa or a pool, to make your time with our escorts really special.</p>
+      <p><strong>Arrange with Us:</strong> Just let us know which hotel you're staying at, and we'll make sure your call girl arrives exactly when and where you need her, whether she’s coming to you or meeting you at her place. We can also help with timing to make everything go smoothly.</p>
+      <p><strong>Pay Attention to Privacy:</strong> Look for hotels that have private check-in options, personal rooms, or in-room dining to help you enjoy your time with our escorts more. Our escort service in <%= loc.name %> can recommend hotels that offer both privacy and comfort.</p>
+      <p><strong>Decide on Your Location:</strong> Do you want to stay in the heart of nightlife, a quiet residential area, or somewhere near a cultural site? Our companions can suggest hotels that fit your plans and preferences.</p>
+      <p><strong>Check Availability:</strong> Use trusted online booking sites like Booking.com or Expedia, or contact the hotel directly to see if rooms are available. Many hotels are flexible with bookings, especially if you need to make last-minute arrangements.</p>
+
+      <h5>Features Hotel Recommended</h5>
+      <p>24/7 Room Service: Choose hotels that offer round-the-clock dining and help with anything you need, so your experience with our escorts is always on track.</p>
+      <p>Discreet Check-In: Many high-end and boutique hotels offer private check-in options to keep your privacy.</p>
+      <p>Luxurious Suites: Go for a suite with a big bedroom, a jacuzzi, or a private balcony to make your time with our high-profile call girls even more enjoyable.</p>
+
+      <h6>Our <%= loc.name %> Call Girls Process is One of the in Best and Fast in City</h6>
+      <p>Booking with us is easy, private, and exciting. Follow these steps to meet our call girls in <%= loc.name %> and have an amazing time:</p>
+      <p>Choose Your Muse: Pick from our beautiful group of call girls, each one ready to match your unique preferences, from their looks to their skills and personality.</p>
+      <p>Explore Our Seductive Gallery: Visit our website to look through detailed profiles of our escorts <%= loc.name %>. Each profile shows their looks, personality, and what they offer, helping you find the right companion for you.</p>
+      <p>Reach Out with Desire: Contact us by phone or WhatsApp for fast, secret communication. Our team is available around the clock to answer questions, talk about what you want, and help you get started.</p>
+      <p>Set the Scene: Decide whether you want an in-call at one of our private spots or an out-call to your hotel or home. Let us know where you are staying, and we’ll set up a smooth and private meeting.</p>
+
+      <h5>Flexible Payment Methods for Easy Booking</h5>
+      <p>We accept all common and convenient payment methods so arranging a meeting with our <%= loc.name %> call girls stays simple and stress-free. Clients can choose cash, UPI, bank transfer, or other secure digital options that suit them best. Clear confirmation is always provided once payment details are settled, keeping the process transparent and quick.</p>
+
+      <h5>Strict Safety and Privacy Policy</h5>
+      <p>Your safety and complete privacy remain our highest priority at every step. All personal information shared during booking is kept strictly confidential and never shared with third parties. Meetings are arranged with full discretion, and both clients and companions are expected to respect clear boundaries and mutual consent. Our call girls in <%= loc.name %> are available around the clock to address any concern and ensure every experience with our escorts in <%= loc.name %> feels secure, respectful, and comfortable from start to finish.</p>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="faq">
+    <div class="wrap faq-wrap">
+      <div class="section-head">
+        <p class="section-kicker">Got Questions?</p>
+        <h2>FAQ's</h2>
+        <p>Answers about booking, privacy, rates, and availability. Still unsure? Call or WhatsApp us anytime.</p>
+      </div>
+      <div class="faq-list">
+        <% faqs.forEach(function(f, i) { %>
+          <details class="card-lux faq-item" <%= i === 0 ? 'open' : '' %>>
+            <summary>
+              <span class="faq-q"><%= f.q %></span>
+              <span class="faq-icon" aria-hidden="true"></span>
+            </summary>
+            <div class="faq-a">
+              <p><%= f.a %></p>
+            </div>
+          </details>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Client Love</p>
+        <h2>What Our Clients Say</h2>
+      </div>
+      <div class="testimonials-grid">
+        <% testimonials.forEach(function(t) { %>
+          <article class="card-lux testimonial-card">
+            <div class="stars"><%= '★'.repeat(t.stars) %></div>
+            <p class="quote">"<%= t.text %>"</p>
+            <span class="name"><%= t.name %></span>
+            <span class="meta"><%= t.meta %></span>
+          </article>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <section class="section section-muted" id="contact">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="section-kicker">Service Area</p>
+        <h2>Service Area - <%= loc.name %></h2>
+        <p>Outcall services available across <%= loc.name %>. I serve major areas with complete privacy.</p>
+      </div>
+      <div class="map-frame">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d242668.2090170571!2d73.721878!3d18.524564!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bc2c4c2a4e3e5f1%3A0x4f9d6c2e3f8b2a1c!2sPune%2C%20Maharashtra!5e0!3m2!1sen!2sin!4v1720000000000" allowfullscreen loading="lazy" referrerpolicy="no-referrer-when-downgrade" title="<%= loc.name %> Escorts Service Area"></iframe>
+      </div>
+      <div class="area-grid">
+        <div class="area-card">
+          <strong>📍 Focus Area</strong>
+          <span><%= loc.name %> hotels, residences &amp; nearby localities</span>
+        </div>
+        <div class="area-card">
+          <strong>🏨 Hotels</strong>
+          <span>All 3★, 4★ &amp; 5★ Hotels | Private Residences</span>
+        </div>
+        <div class="area-card">
+          <strong>🚗 Service Type</strong>
+          <span>Outcall Only • 24×7 Availability</span>
+        </div>
+      </div>
+
+      <div class="section-head" style="margin-top:2.5rem;">
+        <p class="section-kicker">All Local Areas</p>
+        <h2><%= loc.isHome ? 'Pune Local Area Escorts' : 'More Pune Area Pages' %></h2>
+        <p>Browse call girls pages for every major locality — same premium service, local keyword focus.</p>
+      </div>
+      <div class="local-areas-cloud">
+        <% areas.forEach(function(a) { %>
+          <a class="area-chip<%= loc.slug === a.slug ? ' is-active' : '' %>" href="/<%= a.slug %>"><%= a.name %> Escorts</a>
+        <% }) %>
+      </div>
+    </div>
+  </section>
+
+  <%- include('partials/footer') %>
+</body>
+</html>
